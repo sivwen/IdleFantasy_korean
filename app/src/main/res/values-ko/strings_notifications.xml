@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notif_channel_sessions_name">세션 알림</string>
+    <string name="notif_channel_sessions_desc">스킬 세션이 완료되면 알림을 받습니다</string>
+    <string name="notif_channel_farming_name">농사 알림</string>
+    <string name="notif_channel_farming_desc">작물을 수확할 수 있을 때 알림을 받습니다</string>
+    <string name="notif_session_complete_title">세션 완료!</string>
+    <string name="notif_session_complete_body">%1$s 세션이 끝났습니다. 눌러서 보상을 받으세요.</string>
+    <string name="notif_channel_buffs_name">버프 알림</string>
+    <string name="notif_channel_buffs_desc">활성 버프가 만료되면 알림을 받습니다</string>
+    <string name="notif_xp_boost_expired_title">경험치 부스트 만료</string>
+    <string name="notif_xp_boost_expired_body">경험치 2배 부스트가 끝났습니다. 시장에서 다시 활성화하세요.</string>
+    <string name="notif_blessing_expired_title">축복 만료</string>
+    <string name="notif_blessing_expired_body">교회의 축복이 사라졌습니다. 교회에서 갱신하세요.</string>
+    <string name="notif_farming_ready_title">수확 준비 완료!</string>
+    <string name="notif_farming_ready_body">%1$s을(를) 수확할 수 있습니다.</string>
+    <string name="notif_farming_ready_body_multi">밭 %1$d곳을 수확할 수 있습니다.</string>
+</resources>
