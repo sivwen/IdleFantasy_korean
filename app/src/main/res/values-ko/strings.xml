@@ -2471,4 +2471,101 @@
     <string name="story_island_name_button">섬 이름 정하기</string>
     <string name="story_island_label">%1$s 섬</string>
     <string name="shop_sell_blocked_keepsake">%1$s은(는) 스토리 기념품이므로 판매할 수 없습니다.</string>
+    <plurals name="plural_level_ups">
+        <item quantity="one">레벨 %1$d 상승</item>
+        <item quantity="other">레벨 %1$d 상승</item>
+    </plurals>
+
+    <plurals name="plural_items">
+        <item quantity="one">아이템 %1$d개</item>
+        <item quantity="other">아이템 %1$d개</item>
+    </plurals>
+
+    <plurals name="plural_minutes">
+        <item quantity="one">%1$d분</item>
+        <item quantity="other">%1$d분</item>
+    </plurals>
+
+    <plurals name="plural_hours">
+        <item quantity="one">%1$d시간</item>
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+
+    <plurals name="plural_patches">
+        <item quantity="one">밭 %1$d개</item>
+        <item quantity="other">밭 %1$d개</item>
+    </plurals>
+
+    <plurals name="plural_kills">
+        <item quantity="one">%1$d마리 처치</item>
+        <item quantity="other">%1$d마리 처치</item>
+    </plurals>
+
+    <plurals name="plural_quests_completed">
+        <item quantity="one">퀘스트 %1$d개 완료</item>
+        <item quantity="other">퀘스트 %1$d개 완료</item>
+    </plurals>
+
+    <plurals name="plural_collect_sessions">
+        <item quantity="one">세션 %1$d개 보상 수령</item>
+        <item quantity="other">세션 %1$d개 보상 수령</item>
+    </plurals>
+
+    <plurals name="town_garden_bonus">
+        <item quantity="zero">아직 추가 농사 밭이 없습니다.</item>
+        <item quantity="one">추가 농사 밭 +%1$d개</item>
+        <item quantity="other">추가 농사 밭 +%1$d개</item>
+    </plurals>
+
+    <plurals name="town_queue_master_bonus">
+        <item quantity="zero">아직 추가 대기열 슬롯이 없습니다.</item>
+        <item quantity="one">추가 대기열 슬롯 +%1$d개</item>
+        <item quantity="other">추가 대기열 슬롯 +%1$d개</item>
+    </plurals>
+
+    <plurals name="plural_reward_items">
+        <item quantity="one">아이템 ×%1$d</item>
+        <item quantity="other">아이템 ×%1$d</item>
+    </plurals>
+
+    <string-array name="profile_pet_happy_messages">
+        <item>%1$s이(가) 행복해합니다!</item>
+        <item>%1$s이(가) 꼬리를 흔듭니다!</item>
+        <item>%1$s이(가) 다정하게 몸을 비빕니다.</item>
+        <item>%1$s이(가) 기쁘게 울음소리를 냅니다!</item>
+        <item>%1$s이(가) 기쁨의 춤을 춥니다!</item>
+        <item>%1$s이(가) 활짝 웃습니다.</item>
+        <item>%1$s이(가) 더 쓰다듬어 달라고 합니다!</item>
+        <item>%1$s이(가) 매우 기뻐합니다!</item>
+        <item>%1$s이(가) 관심을 받는 것을 좋아합니다!</item>
+        <item>%1$s이(가) 계속 열심히 일하겠다고 약속합니다.</item>
+    </string-array>
+
+    <string-array name="worker_names">
+        <item>알드릭</item>
+        <item>브레나</item>
+        <item>칼더</item>
+        <item>드윈</item>
+        <item>엘라라</item>
+        <item>핀</item>
+        <item>그웨나</item>
+        <item>해드윈</item>
+        <item>아일라</item>
+        <item>요르빅</item>
+        <item>키라</item>
+        <item>레오프윈</item>
+        <item>마렌</item>
+        <item>네사</item>
+        <item>오스윈</item>
+        <item>페트라</item>
+        <item>퀼</item>
+        <item>로웨나</item>
+        <item>스벤</item>
+        <item>틸다</item>
+        <item>유릭</item>
+        <item>베다</item>
+        <item>렌</item>
+        <item>잰더</item>
+        <item>야라</item>
+    </string-array>
 </resources>
