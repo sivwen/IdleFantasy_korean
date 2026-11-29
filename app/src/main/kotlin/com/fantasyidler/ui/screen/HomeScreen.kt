@@ -1058,7 +1058,7 @@ private fun IsleMissionTracker(inventory: Map<String, Int>) {
         Column(Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    text       = "Elder Set Progress",
+                    text       = stringResource(R.string.elder_ui_set_progress),
                     style      = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                     modifier   = Modifier.weight(1f),
@@ -1100,7 +1100,7 @@ private fun IsleMissionTracker(inventory: Map<String, Int>) {
             if (setComplete) {
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    text  = "Full set assembled. Challenge the Last Elder from the Combat tab.",
+                    text  = stringResource(R.string.elder_ui_set_complete),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.primary,
                 )
@@ -1117,13 +1117,13 @@ private fun IsleMissionTracker(inventory: Map<String, Int>) {
         Column(Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    text       = "The Isle Story",
+                    text       = stringResource(R.string.elder_ui_story),
                     style      = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                     modifier   = Modifier.weight(1f),
                 )
                 Text(
-                    text  = "$actsCompleted / 4 acts",
+                    text  = stringResource(R.string.elder_ui_act_progress, actsCompleted),
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.primary,
                     fontWeight = FontWeight.Bold,
@@ -1200,7 +1200,7 @@ private fun IsleHomeContent(
             fontWeight = FontWeight.Bold,
         )
         Text(
-            text  = "Tabs at the bottom go to elder skills, dungeons, quests, and profile. Return to the mainland when done.",
+            text  = stringResource(R.string.elder_ui_navigation_hint),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
@@ -1214,7 +1214,7 @@ private fun IsleHomeContent(
             Column(Modifier.padding(16.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text       = "Elder Set Progress",
+                        text       = stringResource(R.string.elder_ui_set_progress),
                         style      = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
                         modifier   = Modifier.weight(1f),
@@ -1256,7 +1256,7 @@ private fun IsleHomeContent(
                 if (setComplete) {
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text  = "Full set assembled. Challenge the Last Elder from the Combat tab.",
+                        text  = stringResource(R.string.elder_ui_set_complete),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.primary,
                     )
@@ -1273,13 +1273,13 @@ private fun IsleHomeContent(
             Column(Modifier.padding(16.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text       = "The Isle Story",
+                        text       = stringResource(R.string.elder_ui_story),
                         style      = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
                         modifier   = Modifier.weight(1f),
                     )
                     Text(
-                        text  = "$actsCompleted / 4 acts",
+                        text  = stringResource(R.string.elder_ui_act_progress, actsCompleted),
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold,
@@ -1287,7 +1287,7 @@ private fun IsleHomeContent(
                 }
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    text  = "The Elders mastered eternal life through the Grand Ritual and were sealed by their own creation. Retrace their path across four acts.",
+                    text  = stringResource(R.string.elder_ui_story_intro),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -1298,7 +1298,7 @@ private fun IsleHomeContent(
                 IsleActRow("IV",  "The Last Elder",     "Abyssal Depths — face the last corrupted Elder.",                actsCompleted >= 4)
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    text  = "Full quest chain lands in a later build. For now, the Last Elder kill unlocks the final act.",
+                    text  = stringResource(R.string.elder_ui_story_stub),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
