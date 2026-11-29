@@ -798,6 +798,7 @@ private fun LanguageSection() {
         "id"     to stringResource(R.string.settings_lang_indonesian),
         "pt-BR"  to stringResource(R.string.settings_lang_portugues_brasil),
         "ja"     to stringResource(R.string.settings_lang_japanese),
+        "ko"     to "한국어",
         "ga"     to stringResource(R.string.settings_lang_irish),
         "cs"     to stringResource(R.string.settings_lang_czech),
         "pl"     to stringResource(R.string.settings_lang_polish),
