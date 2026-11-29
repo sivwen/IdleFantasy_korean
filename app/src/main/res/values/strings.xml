@@ -2856,4 +2856,25 @@
     <string name="story_island_name_button">Name your island</string>
     <string name="story_island_label">The island of %1$s</string>
     <string name="shop_sell_blocked_keepsake">%1$s is a story keepsake and can’t be sold.</string>
+    <string name="elder_ui_set_progress">Elder Set Progress</string>
+    <string name="elder_ui_set_complete">Full set assembled. Challenge the Last Elder from the Combat tab.</string>
+    <string name="elder_ui_story">The Isle Story</string>
+    <string name="elder_ui_act_progress">%1$d / 4 acts</string>
+    <string name="elder_ui_navigation_hint">Tabs at the bottom go to elder skills, dungeons, quests, and profile. Return to the mainland when done.</string>
+    <string name="elder_ui_story_intro">The Elders mastered eternal life through the Grand Ritual and were sealed by their own creation. Retrace their path across four acts.</string>
+    <string name="elder_ui_story_stub">Full quest chain lands in a later build. For now, the Last Elder kill unlocks the final act.</string>
+    <string name="elder_ui_armor_intro">Craft Elder armor via the Smithing skill. This screen embeds sigil stones into the pieces you own.</string>
+    <string name="elder_ui_no_pieces">No Elder pieces yet</string>
+    <string name="elder_ui_first_piece">Craft your first Elder piece via Smithing to unlock the Sigil Embedder.</string>
+    <string name="elder_ui_owned">Owned: %1$s</string>
+    <string name="elder_ui_embed_intro">Embed sigil stones into your Elder armor for permanent bonuses. Swapping a stone returns the previous one to your inventory.</string>
+    <string name="elder_ui_essence">Elder Essence</string>
+    <string name="elder_ui_essence_cost">%1$d essence</string>
+    <string name="elder_ui_quests">Isle Quests</string>
+    <string name="elder_ui_main_chain">Main Quest Chain</string>
+    <string name="elder_ui_quest_intro">Quests auto-complete when their objectives are met. Each act\'s completion unlocks new lore fragments in the Lore Master.</string>
+    <string name="elder_ui_complete">Complete</string>
+    <string name="elder_ui_locked">Locked</string>
+    <string name="elder_ui_reward">Reward: %1$s</string>
+    <string name="elder_ui_previous">Complete the previous quest to unlock.</string>
 </resources>
