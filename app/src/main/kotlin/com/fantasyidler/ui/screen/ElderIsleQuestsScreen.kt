@@ -1,5 +1,8 @@
 package com.fantasyidler.ui.screen
 
+import androidx.compose.ui.res.stringResource
+import com.fantasyidler.R
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -64,7 +67,7 @@ fun ElderIsleQuestsScreen(
 
     Scaffold(
         contentWindowInsets = WindowInsets.safeDrawing.only(WindowInsetsSides.Top),
-        topBar = { TopAppBar(title = { Text("Isle Quests") }) },
+        topBar = { TopAppBar(title = { Text(stringResource(R.string.elder_ui_quests)) }) },
     ) { padding ->
         LazyColumn(
             modifier            = Modifier.fillMaxSize().padding(padding).padding(horizontal = 16.dp),
@@ -81,7 +84,7 @@ fun ElderIsleQuestsScreen(
                     Column(Modifier.padding(16.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(
-                                text       = "Main Quest Chain",
+                                text       = stringResource(R.string.elder_ui_main_chain),
                                 style      = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
                                 modifier   = Modifier.weight(1f),
@@ -100,7 +103,7 @@ fun ElderIsleQuestsScreen(
                         )
                         Spacer(Modifier.height(6.dp))
                         Text(
-                            text  = "Quests auto-complete when their objectives are met. Each act's completion unlocks new lore fragments in the Lore Master.",
+                            text  = stringResource(R.string.elder_ui_quest_intro),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -159,9 +162,9 @@ private fun QuestChainCard(row: ElderQuestRow) {
                     )
                 }
                 if (row.complete) {
-                    Text("Complete", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.SemiBold)
+                    Text(stringResource(R.string.elder_ui_complete), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.SemiBold)
                 } else if (!row.unlocked) {
-                    Text("Locked", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(stringResource(R.string.elder_ui_locked), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
             if (row.unlocked) {
@@ -183,7 +186,7 @@ private fun QuestChainCard(row: ElderQuestRow) {
                     )
                     Spacer(Modifier.width(12.dp))
                     Text(
-                        text = "Reward: ${row.quest.reward}",
+                        text = stringResource(R.string.elder_ui_reward, row.quest.reward),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary,
                         textAlign = TextAlign.End,
@@ -193,7 +196,7 @@ private fun QuestChainCard(row: ElderQuestRow) {
             } else {
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    text  = "Complete the previous quest to unlock.",
+                    text  = stringResource(R.string.elder_ui_previous),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
