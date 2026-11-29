@@ -2568,4 +2568,25 @@
         <item>잰더</item>
         <item>야라</item>
     </string-array>
+    <string name="elder_ui_set_progress">엘더 세트 진행 상황</string>
+    <string name="elder_ui_set_complete">세트를 모두 갖추었습니다. 전투 탭에서 최후의 엘더에게 도전하세요.</string>
+    <string name="elder_ui_story">섬의 이야기</string>
+    <string name="elder_ui_act_progress">%1$d / 4막</string>
+    <string name="elder_ui_navigation_hint">하단 탭에서 엘더 스킬, 던전, 퀘스트 및 프로필을 확인하세요. 마치면 본토로 돌아가세요.</string>
+    <string name="elder_ui_story_intro">엘더들은 대의식을 통해 영생을 얻었지만 자신들이 만든 것에 의해 봉인되었습니다. 네 개의 막에 걸쳐 그들의 발자취를 따라가세요.</string>
+    <string name="elder_ui_story_stub">전체 연계 퀘스트는 이후 빌드에서 제공됩니다. 현재는 최후의 엘더를 처치하면 마지막 막이 해금됩니다.</string>
+    <string name="elder_ui_armor_intro">제련 스킬로 엘더 방어구를 제작하세요. 이 화면에서 보유한 장비에 인장석을 장착할 수 있습니다.</string>
+    <string name="elder_ui_no_pieces">아직 엘더 장비가 없습니다.</string>
+    <string name="elder_ui_first_piece">제련으로 첫 엘더 장비를 제작하여 인장 장착기를 해금하세요.</string>
+    <string name="elder_ui_owned">보유: %1$s</string>
+    <string name="elder_ui_embed_intro">엘더 방어구에 인장석을 장착하여 영구 보너스를 얻으세요. 인장석을 교체하면 기존 인장석은 인벤토리로 반환됩니다.</string>
+    <string name="elder_ui_essence">엘더 정수</string>
+    <string name="elder_ui_essence_cost">정수 %1$d개</string>
+    <string name="elder_ui_quests">섬 퀘스트</string>
+    <string name="elder_ui_main_chain">메인 연계 퀘스트</string>
+    <string name="elder_ui_quest_intro">목표를 달성하면 퀘스트가 자동 완료됩니다. 각 막을 완료하면 전승 전문가에게서 새로운 기록 조각이 해금됩니다.</string>
+    <string name="elder_ui_complete">완료</string>
+    <string name="elder_ui_locked">잠김</string>
+    <string name="elder_ui_reward">보상: %1$s</string>
+    <string name="elder_ui_previous">이전 퀘스트를 완료하면 해금됩니다.</string>
 </resources>
