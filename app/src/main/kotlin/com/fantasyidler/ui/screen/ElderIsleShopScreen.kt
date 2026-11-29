@@ -144,7 +144,7 @@ fun ElderIsleShopScreen(
                         verticalAlignment     = Alignment.CenterVertically,
                     ) {
                         Text(
-                            text  = "Elder Essence",
+                            text  = stringResource(R.string.elder_ui_essence),
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.weight(1f),
@@ -169,7 +169,7 @@ fun ElderIsleShopScreen(
                                 modifier   = Modifier.weight(1f),
                             )
                             Text(
-                                text  = "${entry.cost} essence",
+                                text  = stringResource(R.string.elder_ui_essence_cost, entry.cost),
                                 style = MaterialTheme.typography.labelMedium,
                                 color = MaterialTheme.colorScheme.primary,
                             )
